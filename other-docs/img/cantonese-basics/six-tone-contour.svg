@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="920" height="560" fill="#fafafa" rx="8" />
+  <text x="460" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#2c3e50">粤语六调调值轮廓（竖向 · 五度标调 + 唱名）</text>
+  <g stroke="#d5d8dc" stroke-width="1">
+    <line x1="70" y1="60" x2="470" y2="60" />
+    <line x1="70" y1="145" x2="470" y2="145" stroke-dasharray="5,5" />
+    <line x1="70" y1="230" x2="470" y2="230" />
+    <line x1="70" y1="315" x2="470" y2="315" stroke-dasharray="5,5" />
+    <line x1="70" y1="400" x2="470" y2="400" />
+  </g>
+  <g font-size="15" fill="#7f8c8d" text-anchor="end">
+    <text x="60" y="66">5 = sol</text>
+    <text x="60" y="151">4 = fa</text>
+    <text x="60" y="236">3 = mi</text>
+    <text x="60" y="321">2 = re</text>
+    <text x="60" y="406">1 = do</text>
+  </g>
+  <line x1="70" y1="420" x2="470" y2="420" stroke="#34495e" stroke-width="1.5" />
+  <text x="270" y="442" text-anchor="middle" font-size="13" fill="#7f8c8d">时长 →（线为滑音走向）</text>
+  <g stroke-width="4" fill="none" stroke-linecap="round">
+    <line x1="70" y1="60" x2="470" y2="60" stroke="#e74c3c" />
+    <line x1="70" y1="230" x2="470" y2="60" stroke="#e67e22" />
+    <line x1="70" y1="230" x2="470" y2="230" stroke="#d4a017" />
+    <line x1="70" y1="315" x2="470" y2="400" stroke="#27ae60" />
+    <line x1="70" y1="400" x2="470" y2="230" stroke="#2980b9" />
+    <line x1="70" y1="315" x2="470" y2="315" stroke="#8e44ad" />
+  </g>
+  <g font-size="15" fill="#2c3e50">
+    <text x="490" y="66">阴平 55 → sol–sol（诗）</text>
+    <text x="490" y="151" fill="#7f8c8d">（fa 不参与六调）</text>
+    <text x="490" y="236">阴去 33 → mi–mi（试）</text>
+    <text x="490" y="321">阳去 22 → re–re（事）</text>
+    <text x="490" y="406">阳平 21 → re–do（时）</text>
+    <text x="490" y="461" fill="#e67e22">阴上 35 → mi–sol（史）</text>
+    <text x="490" y="496" fill="#2980b9">阳上 13 → do–mi（市）</text>
+  </g>
+  <g font-size="13" fill="#95a5a6">
+    <text x="70" y="480">• 平调（55/33/22）＝停在同音高</text>
+    <text x="70" y="500">• 升调（35/13）＝向上滑 • 降调（21）＝向下滑</text>
+    <text x="70" y="520">• 入声三调调值同 55/33/22，仅更短促</text>
+  </g>
+</svg>
