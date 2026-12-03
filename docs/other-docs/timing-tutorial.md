@@ -103,7 +103,7 @@
 
 ### 粗略打轴
 
-1. 使用 [pure-amll.lua](http://localhost:5173/amll_doc/aegisub-automation/helper-scripts.html#pure-amll-%E2%80%94-amll-%E6%AD%8C%E8%AF%8D%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2-%E7%BA%AF%E6%96%87%E6%9C%AC) 脚本导出为 ttml，并且复制到剪贴板；
+1. 使用 [pure-amll.lua](../aegisub-automation/helper-scripts.md#pure-amll-%E2%80%94-amll-%E6%AD%8C%E8%AF%8D%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2-%E7%BA%AF%E6%96%87%E6%9C%AC) 脚本导出为 ttml，并且复制到剪贴板；
 2. 打开 AMLL TTML TOOL，在菜单栏依次点击「文件」「从剪贴板打开」载入歌词；
    ![image-20261204003931958](./img/timing-tutorial/image-20261204003931958.png)
 3. 点击音频栏最右边的按钮载入音频；
@@ -150,8 +150,8 @@
    - 在「说话人」字段填入 ``x-lang:...`` 表示对应语言；
    - 翻译行的「说话人」字段填入 ``x-replace`` 表示逐字翻译，时间轴要么完全没有，要么和原文行保持一致；
    - 带有时间轴的音译行作为逐字音译，注意时间轴保持一致；
-   - 更多标记参考[脚本文档](http://localhost:5173/amll_doc/aegisub-automation/ass2lyric.html)。
-9. 保存时使用 [ass2ttml.v2.lua](http://localhost:5173/amll_doc/aegisub-automation/ass2lyric.html#ass2ttml-v2-lua-%E2%80%94-ass-%E8%BD%AC-ttml-v2) 脚本导出。
+   - 更多标记参考[脚本文档](../aegisub-automation/ass2lyric.md)。
+9. 保存时使用 [ass2ttml.v2.lua](../aegisub-automation/ass2lyric.md#ass2ttml-v2-lua-%E2%80%94-ass-%E8%BD%AC-ttml-v2) 脚本导出。
 
 ## 上传歌词
 
