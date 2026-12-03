@@ -205,3 +205,46 @@ ruby rt {
   z-index: 101;
 }
 
+/**
+ * Component: Keyboard Key (kbd)
+ * 将行内 <kbd> 渲染为立体键盘按键
+ * -------------------------------------------------------------------------- */
+
+.vp-doc kbd {
+  display: inline-block;
+  min-width: 1.75em;
+  padding: 0.15em 0.45em;
+  margin: 0 0.1em;
+
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.82em;
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  color: var(--vp-c-text-1);
+
+  background-color: var(--vp-c-bg-alt);
+  border: 1px solid var(--vp-c-divider);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  /* 顶部内高光 + 底部外投影，模拟键帽的弧面与厚度 */
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* 深色模式下减弱内高光、加强底部投影，避免按键发灰发白 */
+.dark .vp-doc kbd {
+  background-color: var(--vp-c-bg-soft);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* 连续按键之间留出间隔，避免粘连成一串 */
+.vp-doc kbd + kbd {
+  margin-left: 0.25em;
+}
+
