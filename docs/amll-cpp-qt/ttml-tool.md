@@ -2,11 +2,11 @@
 
 一个基于 C++ Qt 的高性能 TTML 歌词转换桌面工具，专为现代 Apple Music TTML 结构设计，提供全面的歌词格式转换、处理和优化功能。
 
-[GitHub 仓库](https://github.com/ranhengzhang/c-ttml-trans-tool) | [DeepWiki 详细文档](https://deepwiki.com/ranhengzhang/c-ttml-trans-tool)
+[GitHub 仓库](https://github.com/planegenes/c-ttml-trans-tool) | [DeepWiki 详细文档](https://deepwiki.com/planegenes/c-ttml-trans-tool)
 
 > [!WARNING]
 >
-> 本项目的 GitHub README 已过时，详情请以 [DeepWiki 文档](https://deepwiki.com/ranhengzhang/c-ttml-trans-tool) 为准。
+> 本项目的 GitHub README 已过时，详情请以 [DeepWiki 文档](https://deepwiki.com/planegenes/c-ttml-trans-tool) 为准。
 
 ## 环境要求
 

@@ -8,8 +8,8 @@
 
 ## 下载
 
-- 从 [Github Actions](https://github.com/ranhengzhang/amll-player-ui-reset/actions/workflows/auto-build.yml) 页面下载自动构建的结果；
-- 克隆 [仓库](https://github.com/ranhengzhang/amll-player-ui-reset) 到本地之后，执行 `pnpm i & pnpm build` 命令。
+- 从 [Github Actions](https://github.com/planegenes/amll-player-ui-reset/actions/workflows/auto-build.yml) 页面下载自动构建的结果；
+- 克隆 [仓库](https://github.com/planegenes/amll-player-ui-reset) 到本地之后，执行 `pnpm i & pnpm build` 命令。
 
 ## 安装
 
@@ -122,7 +122,7 @@
 
 #### 兼容 ruby 注释
 
-在 AMLL Player 中，打开播放页面摁下 <kbd> F12 </kbd> 后修改目标内容为以下格式可以显示标注（无时间轴）：
+在 AMLL Player 中，打开播放页面摁下 <kbd>F12</kbd> 后修改目标内容为以下格式可以显示标注（无时间轴）：
 
 ```html
 <ruby><rt style="

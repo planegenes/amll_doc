@@ -8,7 +8,7 @@
 
 将 ASS 字幕转换为 SPL（Subtitles Per Line）格式的歌词文件，适用于部分歌词播放器。
 
-**下载链接：** [ass2spl.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/ass2spl.lua)
+**下载链接：** [ass2spl.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/ass2spl.lua)
 
 ### ass2ttml.lua — ASS 转 TTML（V1）
 
@@ -16,14 +16,14 @@
 
 **下载链接：**
 
-- 兼容 Aegisub 3.2 版本：[ass2ttml-3.2.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/ass2ttml-3.2.lua)
-- 兼容 Aegisub 3.4 版本：[ass2ttml-3.4.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/ass2ttml-3.4.lua)
+- 兼容 Aegisub 3.2 版本：[ass2ttml-3.2.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/ass2ttml-3.2.lua)
+- 兼容 Aegisub 3.4 版本：[ass2ttml-3.4.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/ass2ttml-3.4.lua)
 
 ### ass2ttml.v2.lua — ASS 转 TTML（V2）
 
 V1 的升级版，支持多语言翻译和音译、多角色演唱者（单人对唱 / 多人和声）、和声处理等高级功能。
 
-**下载链接：** [ass2ttml.v2.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/ass2ttml.v2.lua)
+**下载链接：** [ass2ttml.v2.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/ass2ttml.v2.lua)
 
 ## 依赖库
 

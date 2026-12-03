@@ -2,7 +2,7 @@
 
 一个用于解析 TTML 歌词格式并导出为多种其他格式的 C++ 库。以 TTML 作为核心输入格式，支持导出为 LRC、QRC、YRC、KRC、ASS、SPL、LYS 等主流歌词格式，提供统一的 API 接口。
 
-[GitHub 仓库](https://github.com/ranhengzhang/ttml-cpp-qt-parser)
+[GitHub 仓库](https://github.com/planegenes/ttml-cpp-qt-parser)
 
 ## 环境要求
 

@@ -75,12 +75,12 @@ export default defineConfig({
     ],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/ranhengzhang' }
+      { icon: 'github', link: 'https://github.com/planegenes/amll_doc' }
     ],
 
     footer: {
       message: '本作品采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh" target="_blank">CC BY-SA 4.0</a> 进行许可。<br>Bilibili <a href="https://space.bilibili.com/79936905" target="_blank">@普拉诺格涅斯(Πλανηγενής)</a>。',
-      copyright: `© ${new Date().getFullYear()} ranhengzhang`
+      copyright: `© ${new Date().getFullYear()} planegenes`
     }
   }
 })

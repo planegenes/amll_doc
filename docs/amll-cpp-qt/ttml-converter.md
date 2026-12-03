@@ -2,7 +2,7 @@
 
 一个用于将 TTML 字幕 / 歌词格式转换为多种其他格式的桌面工具。基于 C++ Qt 开发，支持命令行操作，可将 TTML 格式的歌词转换为 LRC、QRC、YRC、KRC、ASS、SPL、LYS 等主流歌词格式。
 
-[GitHub 仓库](https://github.com/ranhengzhang/ttml-converter)
+[GitHub 仓库](https://github.com/planegenes/ttml-converter)
 
 ## 项目组成
 

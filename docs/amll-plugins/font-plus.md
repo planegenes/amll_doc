@@ -4,8 +4,8 @@
 
 ## 下载
 
-- 从 [Github Actions](https://github.com/ranhengzhang/amll-player-font-plus/actions/workflows/auto-build.yml) 页面下载自动构建的结果；
-- 克隆 [仓库](https://github.com/ranhengzhang/amll-player-font-plus) 到本地之后，执行 `pnpm i & pnpm build` 命令。
+- 从 [Github Actions](https://github.com/planegenes/amll-player-font-plus/actions/workflows/auto-build.yml) 页面下载自动构建的结果；
+- 克隆 [仓库](https://github.com/planegenes/amll-player-font-plus) 到本地之后，执行 `pnpm i & pnpm build` 命令。
 
 ## 安装
 

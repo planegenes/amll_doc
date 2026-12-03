@@ -6,11 +6,11 @@
 
 本章节下的 Lua 脚本用于从剪贴板批量导入文本到字幕行。脚本需放置在 Aegisub 的 `automation/autoload/` 目录下。
 
-脚本的 GitHub 源文件链接格式为 `https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/<脚本名>.lua`。
+脚本的 GitHub 源文件链接格式为 `https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/<脚本名>.lua`。
 
 ### replace-rows — 替换行内容
 
-**源码：** [replace-rows.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/replace-rows.lua)
+**源码：** [replace-rows.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/replace-rows.lua)
 
 将剪贴板中的文本按行替换到选中的对话行。剪贴板行数必须与选中行数一致，否则会取消操作并输出每行内容供核对。
 
@@ -21,7 +21,7 @@
 
 ### replace-orig — 替换原文行
 
-**源码：** [replace-orig.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/replace-orig.lua)
+**源码：** [replace-orig.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/replace-orig.lua)
 
 与 `replace-rows` 类似，但仅替换样式为 `orig` 且效果为空或 `karaoke` 的行。剪贴板行数只需与符合条件的 `orig` 行数匹配。
 
@@ -32,7 +32,7 @@
 
 ### add-translation — 添加翻译
 
-**源码：** [add-translation.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/add-translation.lua)
+**源码：** [add-translation.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/add-translation.lua)
 
 从剪贴板读取翻译文本，为每个 `orig` 行在其下方插入一条样式为 `ts` 的翻译行。翻译文本行数必须与有效 `orig` 行数一致。
 
@@ -47,7 +47,7 @@
 
 ### add-transliteration — 添加音译
 
-**源码：** [add-transliteration.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/add-transliteration.lua)
+**源码：** [add-transliteration.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/add-transliteration.lua)
 
 与 `add-translation` 功能类似，但从剪贴板读取音译（罗马字）文本，为每个 `orig` 行在其下方插入一条样式为 `roma` 的音译行。
 
@@ -61,11 +61,11 @@
 
 以下 `.ass` 文件是 Aegisub 字幕模板（Automation Template），用于歌词的自动化渲染。文件需放置在对应的字幕项目中使用。
 
-模板文件的 GitHub 源文件链接格式为 `https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/subtitles/<文件名>`。
+模板文件的 GitHub 源文件链接格式为 `https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/subtitles/<文件名>`。
 
 ### check.ass — 基础检查模板
 
-**源码：** [check.ass](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/subtitles/check.ass)
+**源码：** [check.ass](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/subtitles/check.ass)
 
 一个轻量级的 Aegisub 字幕模板，用于快速检查和验证逐字歌词效果。
 
@@ -81,7 +81,7 @@
 
 ### preview.ass — 完整预览模板
 
-**源码：** [preview.ass](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/subtitles/preview.ass)
+**源码：** [preview.ass](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/subtitles/preview.ass)
 
 一个功能完整的 Aegisub 字幕模板，支持多种歌词样式的同时渲染和更多视觉细节。
 

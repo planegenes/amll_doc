@@ -2,13 +2,13 @@
 
 本目录下的 Lua 脚本用于 Aegisub 自动化，辅助 AMLL 歌词制作工作流。脚本需放置在 Aegisub 的 `automation/autoload/` 目录下。
 
-所有脚本的 GitHub 源文件链接格式为 `https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/<脚本名>.lua`。
+所有脚本的 GitHub 源文件链接格式为 `https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/<脚本名>.lua`。
 
 ## 标记与标签
 
 ### add-num — 添加行编号
 
-**源码：** [add-num.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/add-num.lua)
+**源码：** [add-num.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/add-num.lua)
 
 为所有 `orig` 行自动添加序号标记（`L_1`、`L_2` 等），写入到 `actor` 字段中。非 `orig` 行或背景行会被标记为 `____`。遇到 `x-chor` 标记时序号会自动 +2（为合唱行预留位置）。
 
@@ -18,7 +18,7 @@
 
 ### add-tag — 添加 TTML 标记
 
-**源码：** [add-tag.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/add-tag.lua)
+**源码：** [add-tag.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/add-tag.lua)
 
 为选中行的 `actor` 字段添加 TTML 标记。
 
@@ -48,7 +48,7 @@
 
 ### set-part — 标记歌词部分
 
-**源码：** [set-part.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/set-part.lua)
+**源码：** [set-part.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/set-part.lua)
 
 为选中行添加 `x-part` 标记，用于标注歌词的段落类型（主歌、副歌等）。
 
@@ -77,7 +77,7 @@
 
 ### set-role — 设置角色
 
-**源码：** [set-role.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/set-role.lua)
+**源码：** [set-role.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/set-role.lua)
 
 分为两个子菜单：**设置**（配置角色列表）和**标记**（应用角色到选中行）。
 
@@ -96,7 +96,7 @@
 
 ### auto-sync-time — 自动逐字同步
 
-**源码：** [auto-sync-time.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/auto-sync-time.lua)
+**源码：** [auto-sync-time.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/auto-sync-time.lua)
 
 根据 `orig` 行中的 `{\k...}` 时间标签，自动将翻译行（`ts`）或罗马音行（`roma`）的文本按字符/音节拆分并同步对应的时间码。包含三个子功能：
 
@@ -117,7 +117,7 @@
 
 ### original-copy — 复制原文
 
-**源码：** [original-copy.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/original-copy.lua)
+**源码：** [original-copy.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/original-copy.lua)
 
 将选中行的原文（`orig` 样式）复制到系统剪贴板。支持添加行号和段落标记。
 
@@ -129,7 +129,7 @@
 
 ### original-copy-all — 复制所有原文
 
-**源码：** [original-copy-all.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/original-copy-all.lua)
+**源码：** [original-copy-all.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/original-copy-all.lua)
 
 将所有选中行的 `text_stripped`（去除 ASS 标签后的纯文本）复制到剪贴板，不添加编号。
 
@@ -140,7 +140,7 @@
 
 ### pure-amll — AMLL 歌词格式转换（纯文本）
 
-**源码：** [pure-amll.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/pure-amll.lua)
+**源码：** [pure-amll.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/pure-amll.lua)
 
 将整个字幕文件中所有 `orig` 行转换为 AMLL TTML 格式的歌词并复制到剪贴板。TTML 中包含逐音节的时间标签（`<span begin="..." end="...">`）。
 
@@ -150,7 +150,7 @@
 
 ### pure-sel-amll — AMLL 歌词格式转换（选中部分）
 
-**源码：** [pure-sel-amll.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/pure-sel-amll.lua)
+**源码：** [pure-sel-amll.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/pure-sel-amll.lua)
 
 与 `pure-amll` 功能相同，但仅转换选中的 `orig` 行。会校验选中的行是否合法（必须是 `orig` 样式且效果为空或 `karaoke`）。
 
@@ -163,7 +163,7 @@
 
 ### reset-line — 还原行内容
 
-**源码：** [reset-line.lua](https://github.com/ranhengzhang/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/reset-line.lua)
+**源码：** [reset-line.lua](https://github.com/planegenes/amll-ttml-db-raw-data/raw/refs/heads/main/aegisub/reset-line.lua)
 
 一键还原字幕行的状态：
 - 删除所有 `effect` 为 `fx` 的行
