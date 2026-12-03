@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import footnote from 'markdown-it-footnote'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -7,7 +8,10 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/amll_doc/favicon.ico' }]
   ],
   markdown: {
-    math: true
+    math: true,
+    config: (md) => {
+      md.use(footnote)
+    }
   },
   title: "AMLL Project Document",
   description: "Documents of my own amll-project",
@@ -18,7 +22,9 @@ export default defineConfig({
       { text: 'Home', link: '/' },
       { text: 'AMLL Player Plugins', link: '/amll-plugins/' },
       { text: 'Aegisub Automation Scripts', link: '/aegisub-automation/' },
-      { text: 'AMLL C++ Qt', link: '/amll-cpp-qt/' }
+      { text: 'AMLL C++ Qt', link: '/amll-cpp-qt/' },
+      { text: 'Other Docs', link: '/other-docs/' },
+      { text: '附件', link: '/appendix/' }
     ],
 
     sidebar: [
@@ -47,6 +53,23 @@ export default defineConfig({
           { text: 'LyricParser', link: '/amll-cpp-qt/lyric-parser' },
           { text: 'TTML Trans Tool', link: '/amll-cpp-qt/ttml-tool' },
           { text: 'TTML Converter', link: '/amll-cpp-qt/ttml-converter' }
+        ]
+      },
+      {
+        text: 'Other Docs',
+        items: [
+          { text: '总览', link: '/other-docs/' },
+          { text: '打轴教程', link: '/other-docs/timing-tutorial' },
+          { text: '日语注音规则', link: '/other-docs/japanese-furigana' },
+          { text: '韩语注音规则', link: '/other-docs/korean-romanization' },
+          { text: '粤语基础', link: '/other-docs/cantonese-basics' }
+        ]
+      },
+      {
+        text: '附件',
+        items: [
+          { text: '总览', link: '/appendix/' },
+          { text: '罗马字的拼写法', link: '/appendix/romaji-tsuzuri' }
         ]
       }
     ],

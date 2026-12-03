@@ -18,5 +18,11 @@ features:
   - title: AMLL C++ Qt 项目
     details: 适用于 TTML 歌词格式的 C++ Qt 项目
     link: /amll-cpp-qt
+  - title: Other Docs
+    details: 零散的相关文档
+    link: /other-docs
+  - title: 附件
+    details: 参考资料存档
+    link: /appendix
 ---
 

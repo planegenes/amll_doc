@@ -152,3 +152,56 @@
   margin-top: 0.4em;
 }
 
+/**
+ * Component: Footnotes (markdown-it-footnote)
+ * -------------------------------------------------------------------------- */
+
+.footnotes {
+  margin-top: 2rem;
+  font-size: 0.85em;
+  color: var(--vp-c-text-2);
+}
+
+.footnote-ref {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footnote-backref {
+  margin-left: 0.25em;
+  text-decoration: none;
+}
+
+/**
+ * Component: Ruby 注音
+ * -------------------------------------------------------------------------- */
+
+ruby rt {
+  font-size: 0.75em;
+  color: var(--vp-c-text-2);
+  padding: 0 2px;
+}
+
+/**
+ * Component: Image Zoom (medium-zoom)
+ * 正文图片点击后放大到视区中心
+ * -------------------------------------------------------------------------- */
+
+.vp-doc img {
+  cursor: zoom-in;
+}
+
+/* 已放大的图片不显示放大光标 */
+.vp-doc img.medium-zoom-image--opened {
+  cursor: zoom-out;
+}
+
+/* 遮罩层需高于侧边栏与导航栏 */
+.medium-zoom-overlay {
+  z-index: 100;
+}
+
+.medium-zoom-image--opened {
+  z-index: 101;
+}
+

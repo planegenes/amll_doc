@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 330" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="1080" height="330" fill="#fafafa" rx="8" />
+  <text x="540" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#2c3e50">九声横向铺开（底层为音阶横线：sol fa mi re do）</text>
+  <g stroke="#d5d8dc" stroke-width="1">
+    <line x1="24" y1="52" x2="1058" y2="52" />
+    <line x1="24" y1="92" x2="1058" y2="92" />
+    <line x1="24" y1="132" x2="1058" y2="132" />
+    <line x1="24" y1="172" x2="1058" y2="172" />
+    <line x1="24" y1="212" x2="1058" y2="212" />
+  </g>
+  <g font-size="10" fill="#95a5a6" text-anchor="end">
+    <text x="20" y="56">sol</text>
+    <text x="20" y="96">fa</text>
+    <text x="20" y="136">mi</text>
+    <text x="20" y="176">re</text>
+    <text x="20" y="216">do</text>
+  </g>
+  <g>
+    <rect x="24" y="48" width="112" height="172" rx="6" fill="#fdf2f2" fill-opacity="0.45" stroke="#e74c3c" stroke-width="1.5" />
+    <line x1="46" y1="52" x2="112" y2="52" stroke="#e74c3c" stroke-width="4" stroke-linecap="round" />
+    <text x="80" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#c0392b">阴平 55</text>
+    <text x="80" y="278" text-anchor="middle" font-size="12" fill="#7f8c8d">sol–sol</text>
+  </g>
+  <g>
+    <rect x="142" y="48" width="112" height="172" rx="6" fill="#fef5e7" fill-opacity="0.45" stroke="#e67e22" stroke-width="1.5" />
+    <line x1="164" y1="132" x2="230" y2="52" stroke="#e67e22" stroke-width="4" stroke-linecap="round" />
+    <text x="198" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#ca6f1e">阴上 35</text>
+    <text x="198" y="278" text-anchor="middle" font-size="12" fill="#7f8c8d">mi–sol</text>
+  </g>
+  <g>
+    <rect x="260" y="48" width="112" height="172" rx="6" fill="#fef9e7" fill-opacity="0.45" stroke="#d4a017" stroke-width="1.5" />
+    <line x1="282" y1="132" x2="348" y2="132" stroke="#d4a017" stroke-width="4" stroke-linecap="round" />
+    <text x="316" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#b7950b">阴去 33</text>
+    <text x="316" y="278" text-anchor="middle" font-size="12" fill="#7f8c8d">mi–mi</text>
+  </g>
+  <g>
+    <rect x="378" y="48" width="112" height="172" rx="6" fill="#eafaf1" fill-opacity="0.45" stroke="#27ae60" stroke-width="1.5" />
+    <line x1="400" y1="172" x2="466" y2="212" stroke="#27ae60" stroke-width="4" stroke-linecap="round" />
+    <text x="434" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e8449">阳平 21</text>
+    <text x="434" y="278" text-anchor="middle" font-size="12" fill="#7f8c8d">re–do</text>
+  </g>
+  <g>
+    <rect x="496" y="48" width="112" height="172" rx="6" fill="#eaf2f8" fill-opacity="0.45" stroke="#2980b9" stroke-width="1.5" />
+    <line x1="518" y1="212" x2="584" y2="132" stroke="#2980b9" stroke-width="4" stroke-linecap="round" />
+    <text x="552" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f618d">阳上 13</text>
+    <text x="552" y="278" text-anchor="middle" font-size="12" fill="#7f8c8d">do–mi</text>
+  </g>
+  <g>
+    <rect x="614" y="48" width="112" height="172" rx="6" fill="#f4ecf7" fill-opacity="0.45" stroke="#8e44ad" stroke-width="1.5" />
+    <line x1="636" y1="172" x2="702" y2="172" stroke="#8e44ad" stroke-width="4" stroke-linecap="round" />
+    <text x="670" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#7d3c98">阳去 22</text>
+    <text x="670" y="278" text-anchor="middle" font-size="12" fill="#7f8c8d">re–re</text>
+  </g>
+  <g>
+    <rect x="732" y="48" width="112" height="172" rx="6" fill="#fdedec" fill-opacity="0.45" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4,3" />
+    <line x1="754" y1="52" x2="820" y2="52" stroke="#c0392b" stroke-width="4" stroke-linecap="round" />
+    <text x="788" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#922b21">上阴入 5</text>
+    <text x="788" y="278" text-anchor="middle" font-size="12" fill="#7f8c8d">sol（促）</text>
+  </g>
+  <g>
+    <rect x="850" y="48" width="112" height="172" rx="6" fill="#fef9e7" fill-opacity="0.45" stroke="#b7950b" stroke-width="1.5" stroke-dasharray="4,3" />
+    <line x1="872" y1="132" x2="938" y2="132" stroke="#b7950b" stroke-width="4" stroke-linecap="round" />
+    <text x="906" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#9a7d0a">下阴入 3</text>
+    <text x="906" y="278" text-anchor="middle" font-size="12" fill="#7f8c8d">mi（促）</text>
+  </g>
+  <g>
+    <rect x="968" y="48" width="90" height="172" rx="6" fill="#f4ecf7" fill-opacity="0.45" stroke="#7d3c98" stroke-width="1.5" stroke-dasharray="4,3" />
+    <line x1="990" y1="172" x2="1046" y2="172" stroke="#7d3c98" stroke-width="4" stroke-linecap="round" />
+    <text x="1013" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#6c3483">阳入 2</text>
+    <text x="1013" y="278" text-anchor="middle" font-size="12" fill="#7f8c8d">re（促）</text>
+  </g>
+  <text x="540" y="312" text-anchor="middle" font-size="12" fill="#95a5a6">底层五条横线＝音阶参照（sol=5, fa=4, mi=3, re=2, do=1）｜虚线框＝入声（更短促）｜顺序「诗史试时市事 · 识锡食」</text>
+</svg>
